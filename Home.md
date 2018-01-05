@@ -1,6 +1,3 @@
-Welcome to the zml_webcontrol wiki!
-
+screenshot of the control page:
 ![screenshot](images/screenshot.png)
-
-[[/images/screenshot.png|screenshot]]
 
